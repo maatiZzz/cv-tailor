@@ -1,0 +1,46 @@
+# Local user workspace (private data, SQLite DB, generated PDFs, uploads, HTTP cache)
+workspace/
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Python environments, build artifacts & caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.cache/
+*.egg-info/
+dist/
+build/
+
+# Frontend (Phase 2)
+frontend/node_modules/
+frontend/dist/
+
+# Databases
+*.db
+*.sqlite
+*.sqlite3
+
+# IDEs & OS
+.idea/
+.vscode/
+.DS_Store
+
+# Legacy single-user private paths (kept ignored for safety)
+experience/
+assets/profile.jpg
+assets/profile_original.jpg
+cv_content/
+template/
+output/
+raports/
+input/
+data/
+.agents/skills/prepare-cv-content/references/
