@@ -25,7 +25,8 @@ The repository holds the clean v0.1 baseline (`backend/app/offers/`: URL normali
 
 ```bash
 cd backend
-pytest -v
+uv sync --locked
+uv run --locked pytest
 ```
 
 Repository rules and conventions are documented in [AGENTS.md](AGENTS.md).
